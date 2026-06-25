@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "job-search-assistant"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "arcadepy>=0.1.0",
+    "langgraph>=0.2.0",
+    "langchain-core>=0.3.0",
+    "langchain-anthropic>=0.3.0",
+    "langchain-openai>=0.2.0",
+    "pydantic-settings>=2.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agent*", "config*", "utils*"]
